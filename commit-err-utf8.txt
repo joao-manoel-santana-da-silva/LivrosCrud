@@ -1,0 +1,21 @@
+﻿git : Author identity unknown
+No linha:1 caractere:1
++ git commit -m "Initial commit" > commit-out.txt 2> commit-err.txt ; g ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Author identity unknown:String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 
+'Samsung@BOOK-LGGAKS3OGK.(none)')

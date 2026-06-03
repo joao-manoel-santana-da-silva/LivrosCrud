@@ -1,0 +1,2 @@
+error: pathspec 'Initial' did not match any file(s) known to git
+error: pathspec 'commit\  ; git branch -M main  ; git remote remove origin  ; git remote add origin https://github.com/joao-manoel-santana-da-silva/LivrosCrud.git  ; git push -u origin main ' did not match any file(s) known to git

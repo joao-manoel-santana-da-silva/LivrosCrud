@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>CRUD de Livros</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Cadastro de Livros</h1>
+
+  <form id="form-produto">
+    <input type="hidden" id="produto-id">
+
+    <label>
+      Título do Livro:
+      <input type="text" id="nome" required>
+    </label>
+
+    <label>
+      Preço:
+      <input type="number" id="preco" step="0.01" required>
+    </label>
+
+    <label>
+      Estoque:
+      <input type="number" id="estoque" value="0" required>
+    </label>
+
+    <label>
+      Gênero / Categoria:
+      <input type="text" id="categoria">
+    </label>
+
+    <div class="botoes">
+      <button type="submit" id="btn-salvar">Salvar Livro</button>
+      <button type="button" id="btn-cancelar" hidden>Cancelar</button>
+    </div>
+  </form>
+
+  <h2>Acervo de Livros</h2>
+  <table id="tabela-produtos">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Título</th>
+        <th>Preço</th>
+        <th>Estoque</th>
+        <th>Gênero/Categoria</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
